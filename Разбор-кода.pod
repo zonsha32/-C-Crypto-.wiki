@@ -1,14 +1,14 @@
 Сначала подключим заголовочные файлы, требуемые для выполнения программы:
 
-#include <iostream>
-#include <string>
-#include <fstream>
+B<B<#include <iostream>>>
+B<B<#include <string>>>
+B<B<#include <fstream>>>
 
-#include "C:\Libraries\cryptopp564\gost.h"
-#include "C:\Libraries\cryptopp564\modes.h"
-#include "C:\Libraries\cryptopp564\files.h"
-#include "C:\Libraries\cryptopp564\cryptlib.h"
-#include "C:\Libraries\cryptopp564\hex.h"
+B<B<#include "C:\Libraries\cryptopp564\gost.h">>
+B<B<#include "C:\Libraries\cryptopp564\modes.h">>
+B<B<#include "C:\Libraries\cryptopp564\files.h">>
+B<B<#include "C:\Libraries\cryptopp564\cryptlib.h">>
+B<B<#include "C:\Libraries\cryptopp564\hex.h">>
 
 Далее проверим правильность ввода данных:
 
